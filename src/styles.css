@@ -54,6 +54,7 @@ h2 {
   font-size: 1.125rem;
 }
 
+/* Only code focuses a heading (App.tsx does after a delete). It isn't a control, so no outline. */
 h2:focus {
   outline: none;
 }

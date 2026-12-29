@@ -1,6 +1,8 @@
 /**
  * A stand-in for the telemetry API, so the dashboard can run and be tested without the backend.
- * It holds entries in memory and follows the real API's paths, status codes and error format.
+ * It holds entries in memory and covers only what the dashboard uses, with the real API's paths,
+ * status codes and error format. Left out: pagination, GET /telemetry/:id, the 100-character
+ * limit on satellite IDs, and the 422 for an unknown status filter.
  */
 
 import { STATUSES, type HealthStatus, type NewTelemetry, type Telemetry } from "../src/types.ts";

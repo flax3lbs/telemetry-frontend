@@ -54,7 +54,8 @@ async function request(path: string, init: RequestInit): Promise<Response> {
   } catch (error) {
     if (init.signal?.aborted) throw error; // cancelled by us, so not a failure to report
     logger.error(`${name} failed ${duration()}`, error);
-    // Browsers give no reason for a failed request, so name the likely one.
+    // Either the request timed out or it failed. Browsers give no reason for a failure, so both
+    // get the same message, which names the likely cause. The log keeps the original error.
     throw new ApiError(
       "Can't reach the dashboard's server. Check that it is running and that you are connected.",
     );

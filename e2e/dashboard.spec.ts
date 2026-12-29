@@ -20,6 +20,7 @@ async function openForm(page: Page) {
 }
 
 test("shows entries, filters them and fits the screen", async ({ page }) => {
+  // mock/sample-data.ts has three SAT-001 entries, and one critical entry, from SAT-003.
   await expect(rows(page).filter({ hasText: "SAT-001" })).toHaveCount(3);
 
   const width = await page.evaluate(() => document.documentElement.scrollWidth);
@@ -63,6 +64,7 @@ test("keeps dark mode after a reload", async ({ page }) => {
   await page.getByRole("button", { name: "Switch to dark mode" }).click();
   await page.reload();
   await expect(page.getByRole("button", { name: "Switch to light mode" })).toBeVisible();
+  // The dark value of --page in styles.css, #0d1420.
   await expect(page.locator("html")).toHaveCSS("background-color", "rgb(13, 20, 32)");
 });
 

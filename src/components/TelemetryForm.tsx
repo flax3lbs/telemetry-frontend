@@ -9,6 +9,7 @@ interface Props {
   onAdd: (entry: NewTelemetry) => Promise<unknown>;
 }
 
+/** Keep the fields in the order they appear on screen: showErrors focuses the first invalid one. */
 function emptyForm(): FormValues {
   return {
     satelliteId: "",

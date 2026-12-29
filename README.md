@@ -78,7 +78,7 @@ npx vercel login
 npx vercel --prod
 ```
 
-Or import the Git repository on Vercel and set **Root Directory** to `frontend`. Vercel then publishes again after every push. `vercel.json` holds the other settings.
+Or import this repository on Vercel and leave **Root Directory** at its default, because the dashboard is at the top of the repository. Vercel then publishes again after every push. `vercel.json` holds the other settings.
 
 To try the demo locally first, run `npm run build:demo` and then `npm run preview`.
 
