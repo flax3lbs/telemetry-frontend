@@ -1,12 +1,12 @@
 # Satellite Telemetry Dashboard
 
-A web page for viewing, filtering, sorting, adding and deleting satellite telemetry. Built with React, TypeScript and Vite. It uses the API in `../backend`, or a built-in mock API that needs no backend.
+A web page for viewing, filtering, sorting, adding and deleting satellite telemetry. Built with React, TypeScript and Vite. It uses the API in `../telemetry-backend`, or a built-in mock API that needs no backend.
 
 ## Run it
 
 Requires Node.js 22.12 or newer (22, 24 or 26).
 
-1. Start the API by following `../backend/README.md`. It should be running at http://localhost:8000.
+1. Start the API by following `../telemetry-backend/README.md`. It should be running at http://localhost:8000.
 2. In this folder, run:
 
 ```sh
